@@ -1,0 +1,18 @@
+{
+  "name": "ruiying-gtm-diy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "睿赢 GTM 商机管理系统个人可上线雏形：Node.js + PostgreSQL + REST API + 静态前端托管",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "PORT=8867 node server.js",
+    "local": "./start-local.sh"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
